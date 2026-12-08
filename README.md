@@ -2,7 +2,7 @@
 
 A client sends a batch of sales and gets a report ID back immediately. A separate worker totals revenue by SKU. Resending the same request returns the original ID, even after a restart.
 
-This is a small, AI-assisted TypeScript portfolio demo with synthetic data. It runs locally and needs no API key, cloud account or external service.
+The TypeScript API and worker share a local SQLite database. You can run the example with the included synthetic sales data, without an API key or cloud account.
 
 ## Try it
 
