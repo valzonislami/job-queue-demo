@@ -1,0 +1,5 @@
+[
+  { "sku": "NOTEBOOK", "units": 2, "unitCents": 450 },
+  { "sku": "PEN", "units": 3, "unitCents": 125 },
+  { "sku": "NOTEBOOK", "units": 1, "unitCents": 450 }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "job-queue-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local TypeScript job queue for sales reports, backed by SQLite.",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/main.js api",
+    "worker": "node dist/src/main.js worker",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3"
+  }
+}
